@@ -1,0 +1,119 @@
+body {
+    font-family: 'Arial', sans-serif;
+    color: #333;
+    transition: background-color 0.5s, color 0.5s;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.text-primary {
+    color: #007bff !important;
+}
+
+.profile-img {
+    max-width: 16rem;
+    max-height: 16rem;
+    border: 0.5rem solid #cf91f5;
+    object-fit: cover;
+}
+
+#mainNav .navbar-brand {
+    font-weight: bold;
+}
+#mainNav .nav-link {
+    font-weight: 600;
+}
+.bg-primary {
+    background-color: #cf91f5 !important;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 3.5rem;
+    width: 3.5rem;
+    background-color: #cf91f5;
+    color: #fff;
+    border-radius: 100%;
+    font-size: 1.5rem;
+    margin-right: 1rem;
+    transition: background-color 0.3s;
+}
+.social-icon:hover {
+    background-color: #007bff;
+}
+
+
+body.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+body.dark-mode .resume-section {
+    background-color: #1e1e1e !important;
+    color: #e0e0e0;
+}
+
+body.dark-mode .text-primary {
+    color: #4da6ff !important;
+}
+
+body.dark-mode .subheading {
+    color: #b0b0b0;
+}
+
+body.dark-mode .navbar-dark {
+    background-color: #31063d !important;
+}
+
+body.dark-mode .social-icon {
+    background-color: #31063d;
+}
+body.dark-mode .social-icon:hover {
+    background-color: #4da6ff;
+}
+
+
+.dev-icons i {
+    font-size: 4rem;
+    color: #cf91f5;
+    transition: color 0.3s;
+}
+.dev-icons i:hover {
+    color: #007bff;
+}
+body.dark-mode .dev-icons i {
+    color: #521363;
+}
+body.dark-mode .dev-icons i:hover {
+    color: #4da6ff;
+}
+
+
+
+
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.6s ease-out;
+}
+
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+
+#habilidades.highlighted {
+    background-color: #cdebff;
+    transition: background-color 0.5s ease;
+}
+body.dark-mode #habilidades.highlighted {
+    background-color: #80d4e9;
+    transition: background-color 0.5s ease;
+}
